@@ -53,3 +53,5 @@ worktree*
 __pycache__/
 .claude
 org2
+
+**/.claude/settings.local.json
