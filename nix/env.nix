@@ -41,6 +41,7 @@ let
       aws-iam-authenticator
       awscli2
       wget
+      process-compose
     ] ++ [
       z
     ]);
